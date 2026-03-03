@@ -1,0 +1,32 @@
+// Java program to demonstrate Exception Handling
+import java.util.Scanner;
+
+public class ExceptionHandlingDemo {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num1, num2;
+        int result;
+
+        try {
+            System.out.print("Enter first number: ");
+            num1 = sc.nextInt();
+            
+            System.out.print("Enter second number: ");
+            num2 = sc.nextInt();
+
+            // Division operation
+            result = num1 / num2;
+            System.out.println("Result: " + result);
+        } 
+        catch (ArithmeticException e) {
+            System.out.println("Error: Cannot divide by zero!");
+        } 
+        catch (Exception e) {
+            System.out.println("Error: Invalid input! Please enter integers only.");
+        } 
+        finally {
+            System.out.println("Thank you for using the program.");
+            sc.close();
+        }
+    }
+}
